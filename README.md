@@ -337,6 +337,8 @@ Use the GitHub [issue tracker][ice_cube-issues]
 	tracking (accompanying failing tests are awesome) and feature requests
 * Submit via fork and pull request (include tests)
 * If you're working on something major, shoot me a message beforehand
+* [ARCHITECTURE.md](ARCHITECTURE.md) explains how `Schedule`, `Rule`, and the
+	validation system fit together
 
 
 
