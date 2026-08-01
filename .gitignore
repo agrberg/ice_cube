@@ -10,3 +10,6 @@
 
 # rspec failure tracking
 .rspec_status
+
+# Claude Code per-developer settings (CLAUDE.md itself is checked in)
+/.claude/settings.local.json
